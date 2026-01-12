@@ -2,7 +2,7 @@ import React from 'react'
 import disney from './../assets/disney.png'
 import marvel from './../assets/marvel.png'
 import nationalG from './../assets/nationalG.png'
-import pixar from './../assets/pixar'
+import pixar from './../assets/pixar.png'
 import starwar from './../assets/starwar.png'
 
 import starwarV from './../assets/Videos/star-wars.mp4'
